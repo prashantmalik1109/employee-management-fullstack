@@ -1,0 +1,24 @@
+# Java
+*.class
+*.log
+
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Angular
+node_modules/
+dist/
+.angular/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
